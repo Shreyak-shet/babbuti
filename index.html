@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Our Distance ❤️</title>
+
+    <style>
+      body {
+        margin: 0;
+        font-family: "Segoe UI", sans-serif;
+        background: linear-gradient(to right, #0f172a, #1e293b);
+        color: white;
+        text-align: center;
+
+        overflow-x: hidden;
+        overflow-y: auto;
+      }
+
+      /* Title */
+      h1 {
+        margin-top: 30px;
+      }
+
+      /* Map */
+      .map {
+        position: relative;
+        width: 90%;
+        height: 200px;
+        margin: 50px auto;
+      }
+
+      /* Points */
+      .point {
+        position: absolute;
+        font-size: 18px;
+      }
+
+      /* Animated line */
+      .line {
+        position: absolute;
+        height: 3px;
+        background: linear-gradient(to right, pink, red);
+        top: 50%;
+        left: 10%;
+        width: 0;
+        animation: drawLine 3s forwards;
+      }
+
+      @keyframes drawLine {
+        from {
+          width: 0;
+        }
+        to {
+          width: 80%;
+        }
+      }
+
+      /* Distance */
+      #distance {
+        font-size: 22px;
+      }
+
+      /* Typing text */
+      .msg {
+        margin-top: 20px;
+        font-size: 20px;
+        min-height: 30px;
+      }
+
+      /* Button */
+      button {
+        margin-top: 20px;
+        padding: 12px 25px;
+        border: none;
+        background: pink;
+        color: black;
+        font-size: 16px;
+        cursor: pointer;
+        border-radius: 20px;
+      }
+
+      /* Final message */
+      #finalMsg {
+        display: none;
+        margin: 40px auto;
+        font-size: 18px;
+        line-height: 1.8;
+        width: 85%;
+        max-width: 700px;
+        text-align: left;
+        opacity: 0;
+        transition: opacity 1.5s ease;
+      }
+      /* Floating hearts */
+      .heart {
+        position: absolute;
+        color: pink;
+        animation: float 5s linear infinite;
+      }
+
+      @keyframes float {
+        0% {
+          transform: translateY(100vh);
+          opacity: 1;
+        }
+        100% {
+          transform: translateY(-10vh);
+          opacity: 0;
+        }
+      }
+      .light-mode {
+        background: linear-gradient(to right, #ffdde1, #ee9ca7);
+        color: #111;
+        transition: all 1.5s ease;
+      }
+      #finalMsg {
+        max-height: 300px;
+        overflow-x: hidden;
+        overflow-y: auto;
+
+        opacity: 0;
+        transition: opacity 1.5s ease;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>From Ahmedabad to Bangalore ❤️</h1>
+
+    <div class="map">
+      <div class="point" style="left: 5%; top: 50%">📍 Ahmedabad</div>
+      <div class="point" style="right: 5%; top: 50%">📍 Bangalore</div>
+      <div class="line"></div>
+    </div>
+
+    <h2 id="distance">Distance: 1500 km</h2>
+    <h3 id="relationTime"></h3>
+
+    <div class="msg" id="typing"></div>
+
+    <button onclick="showFinal()">Open My Heart 💖</button>
+    <h3 id="letterTitle" style="display: none">💌 A letter only for you...</h3>
+    <div
+      id="finalMsg"
+      style="
+        display: none;
+        margin-top: 20px;
+        font-size: 18px;
+        line-height: 1.6;
+        width: 80%;
+        margin-left: auto;
+        margin-right: auto;
+      "
+    >
+      Babba… ❤️ <br /><br />
+
+      It’s funny how we started, right? From being strangers… to small small
+      arguments… and somehow life pushed both of us into the same place when we
+      felt alone. <br /><br />
+
+      Maybe that’s when everything actually began. <br /><br />
+
+      You didn’t come into my life loudly… you just stayed… talked… cared… and
+      slowly became my person. <br /><br />
+
+      All our memories… I swear, every single one is special to me. From our
+      first time at Pilikula park holding hands 🥺 to all those functions where
+      we were always together… to winning that cong event as partners 😌 and all
+      our secret moments that are just ours ❤️ <br /><br />
+
+      You know what I love the most about you? The way you care for me… the way
+      you treat me like a baby… making sure I eat, get snacks, and trying to buy
+      everything I like 🥹 <br /><br />
+
+      And yes… I get annoyed when you start making fun of me 😤 but honestly… I
+      love that too 😄 Because it’s you. <br /><br />
+
+      And yes… we do fight. A lot these days 😅<br /><br />
+
+      Sometimes it’s because of small misunderstandings… you feel like I don’t
+      care or don’t do enough, and I feel like when I’m already upset, you don’t
+      try to understand me and it becomes even more complicated.<br /><br />
+
+      We get angry… we say things… and then both of us end up being sad.
+      Sometimes it even reaches that point where it feels like… maybe we should
+      just stay separate.<br /><br />
+
+      But the truth is — my heart never agrees with that.<br /><br />
+
+      No matter how much we fight, I don’t want anyone else. I don’t think I can
+      ever find someone better than you. You are not just a part of my life… you
+      feel like the last person I chose with my whole heart ❤️<br /><br />
+
+      Sometimes you want me to say sorry, sometimes I want you to say it… and we
+      both end up thinking the other one is wrong 😄<br /><br />
+
+      But one thing I know — even if my reactions change, it’s only because of
+      how much you affect me.<br /><br />
+
+      When you ignore me or your tone changes… it hurts more than I can explain…
+      like I’m smiling outside but slowly breaking inside.<br /><br />
+
+      Still… no matter how long it takes, we always come back, talk, and fix
+      everything. And maybe that’s what makes us… us ❤️<br /><br />
+
+      So even if we fight, even if we get angry… I’m not going anywhere. Because
+      at the end of everything… it’s always you.<br /><br />
+
+      You make me feel safe, happy, calm… like my whole mood depends on you.
+      Even your small changes make me worried… that’s how much you mean to me.
+      <br /><br />
+
+      Right now, what I miss the most is everything… your jokes, our
+      togetherness, holding hands, you annoying me, feeding me… just being with
+      you. <br /><br />
+
+      I don’t want anything complicated in life… just one simple wish — to be
+      with you permanently. <br /><br />
+
+      A life where we have everything we need… a good job, a peaceful home,
+      maybe a baby… and just live happily together ❤️ <br /><br />
+
+      Babba, Babbuti, my Cheetah 🐆 no matter the distance… you are my
+      everything. <br /><br />
+
+      Happy Birthday, my person 🎂❤️
+    </div>
+
+    <div
+      id="chatBox"
+      style="display: none; margin-top: 30px; font-size: 18px"
+    ></div>
+
+    <script>
+      // Typing effect
+      let text =
+        "Even though we are miles apart, you are always close to my heart...";
+      let i = 0;
+
+      function typeWriter() {
+        if (i < text.length) {
+          document.getElementById("typing").innerHTML += text.charAt(i);
+          i++;
+          setTimeout(typeWriter, 50);
+        }
+      }
+
+      typeWriter();
+
+      // Button click
+      function showFinal() {
+        let msg = document.getElementById("finalMsg");
+        let title = document.getElementById("letterTitle");
+
+        msg.style.display = "block";
+        title.style.display = "block";
+
+        setTimeout(() => {
+          msg.style.opacity = 1;
+          msg.scrollIntoView({ behavior: "smooth" });
+        }, 100);
+        document.body.classList.add("light-mode");
+        setTimeout(startChat, 3000);
+      }
+
+      // Floating hearts
+      function createHeart() {
+        let heart = document.createElement("div");
+        heart.className = "heart";
+        heart.innerHTML = "💖";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.fontSize = Math.random() * 20 + 15 + "px";
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+          heart.remove();
+        }, 5000);
+      }
+
+      setInterval(createHeart, 300);
+
+      // Relationship duration (from stranger to now)
+      function updateRelationTime() {
+        let start = new Date("2021-01-01"); // 🔴 change this
+        let now = new Date();
+
+        let diff = now - start;
+
+        let years = Math.floor(diff / (1000 * 60 * 60 * 24 * 365));
+        let months = Math.floor((diff / (1000 * 60 * 60 * 24 * 30)) % 12);
+        let days = Math.floor((diff / (1000 * 60 * 60 * 24)) % 30);
+        let hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        let minutes = Math.floor((diff / (1000 * 60)) % 60);
+        let seconds = Math.floor((diff / 1000) % 60);
+
+        document.getElementById("relationTime").innerText =
+          years +
+          "y " +
+          months +
+          "m " +
+          days +
+          "d " +
+          hours +
+          "h " +
+          minutes +
+          "m " +
+          seconds +
+          "s ❤️ of us";
+      }
+
+      setInterval(updateRelationTime, 1000);
+      updateRelationTime();
+
+      function startChat() {
+        let chat = document.getElementById("chatBox");
+        chat.style.display = "block";
+
+        let messages = [
+          "You: Babbaaa 😤",
+          "Him: Whattt 😂",
+          "You: I miss you",
+          "Him: Come here then 😌",
+          "You: Distance 😭",
+          "Him: Heart is near ❤️",
+        ];
+
+        let i = 0;
+
+        function showMsg() {
+          if (i < messages.length) {
+            let p = document.createElement("p");
+            p.innerText = messages[i];
+            chat.appendChild(p);
+            i++;
+            setTimeout(showMsg, 1000);
+          }
+        }
+
+        showMsg();
+      }
+    </script>
+  </body>
+</html>
